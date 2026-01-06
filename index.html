@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Head Mentor Tizimi Taqdimoti</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f8fafc;
+    }
+    .card-hover:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    }
+    .gradient-text {
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-image: linear-gradient(to right, #2563eb, #7c3aed);
+    }
+  </style>
+</head>
+<body class="text-gray-800">
+  
+  <!-- Header Section -->
+  <header class="bg-white shadow-sm border-b border-gray-100 p-6 sticky top-0 z-50">
+    <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+      <div class="flex items-center gap-4 mb-4 md:mb-0">
+        <!-- Logo joylashuvi -->
+        <div class="shrink-0">
+          <img src="./logo.png" 
+          alt="Kompaniya Logotipi" 
+          class="h-14 w-auto object-contain"
+          onerror="this.style.display='none'; document.getElementById('default-icon').style.display='flex';">
+          
+          <!-- Fallback Icon (agar logo.png topilmasa ko'rinadi) -->
+          <div id="default-icon" class="hidden bg-blue-600 text-white p-3 rounded-lg items-center justify-center h-14 w-14">
+            <i class="fas fa-chalkboard-teacher text-xl"></i>
+          </div>
+        </div>
+        
+        <div>
+          <h1 class="text-2xl font-bold text-gray-900">Yangi Boshqaruv Tizimi</h1>
+          <p class="text-gray-500 text-sm">Head Mentorlar Lavozimini Joriy Qilish Bo'yicha Taklif</p>
+        </div>
+      </div>
+      <div>
+        <span class="bg-green-100 text-green-700 px-4 py-2 rounded-full text-sm font-semibold border border-green-200">
+          <i class="fas fa-check-circle mr-2"></i>Status: Tasdiqlash uchun
+        </span>
+      </div>
+    </div>
+  </header>
+  
+  <main class="container mx-auto p-4 md:p-8 space-y-10">
+    
+    <!-- 1. Head Mentorlar Ro'yxati -->
+    <section>
+      <h2 class="text-xl font-bold text-gray-800 mb-6 flex items-center">
+        <span class="bg-blue-100 text-blue-600 w-8 h-8 rounded-full flex items-center justify-center mr-3 text-sm">1</span>
+        Yo'nalishlar Bo'yicha Head Mentorlar
+      </h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Frontend -->
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 card-hover transition duration-300">
+          <div class="flex items-center gap-4 mb-4">
+            <div class="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center text-blue-600 text-xl">
+              <i class="fab fa-js"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg">Muhammadaziz To'lqinboyev</h3>
+              <p class="text-blue-600 text-sm font-medium">Frontend Head Mentor</p>
+            </div>
+          </div>
+          <div class="h-1 w-full bg-blue-100 rounded-full overflow-hidden">
+            <div class="h-full bg-blue-500 w-full"></div>
+          </div>
+        </div>
+        
+        <!-- Python -->
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 card-hover transition duration-300">
+          <div class="flex items-center gap-4 mb-4">
+            <div class="w-12 h-12 rounded-full bg-yellow-50 flex items-center justify-center text-yellow-600 text-xl">
+              <i class="fab fa-python"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg">Shoxrux Abduraxmonov</h3>
+              <p class="text-yellow-600 text-sm font-medium">Python Head Mentor</p>
+            </div>
+          </div>
+          <div class="h-1 w-full bg-yellow-100 rounded-full overflow-hidden">
+            <div class="h-full bg-yellow-500 w-full"></div>
+          </div>
+        </div>
+        
+        <!-- Robotexnika -->
+        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 card-hover transition duration-300">
+          <div class="flex items-center gap-4 mb-4">
+            <div class="w-12 h-12 rounded-full bg-red-50 flex items-center justify-center text-red-600 text-xl">
+              <i class="fas fa-robot"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-lg">Asilbek Mamadaliyev</h3>
+              <p class="text-red-600 text-sm font-medium">Robotexnika Head Mentor</p>
+            </div>
+          </div>
+          <div class="h-1 w-full bg-red-100 rounded-full overflow-hidden">
+            <div class="h-full bg-red-500 w-full"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- 2. Asosiy Vazifalar -->
+    <section>
+      <h2 class="text-xl font-bold text-gray-800 mb-6 flex items-center">
+        <span class="bg-purple-100 text-purple-600 w-8 h-8 rounded-full flex items-center justify-center mr-3 text-sm">2</span>
+        Head Mentorlarning Asosiy Vazifalari
+      </h2>
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-0 divide-y md:divide-y-0 md:divide-x divide-gray-100">
+          
+          <div class="p-6 hover:bg-gray-50 transition">
+            <i class="fas fa-tasks text-purple-500 text-2xl mb-4"></i>
+            <h4 class="font-bold text-gray-900 mb-2">Nazorat va Sifat</h4>
+            <p class="text-gray-600 text-sm">Darslar sifati va mentorlar faoliyatini doimiy nazorat qilish.</p>
+          </div>
+          
+          <div class="p-6 hover:bg-gray-50 transition">
+            <i class="fas fa-file-alt text-blue-500 text-2xl mb-4"></i>
+            <h4 class="font-bold text-gray-900 mb-2">Kontent Yaratish</h4>
+            <p class="text-gray-600 text-sm">Har oy o'quvchilar va mentorlar uchun 12 ta dars kontentini ishlab chiqish.</p>
+          </div>
+          
+          <div class="p-6 hover:bg-gray-50 transition">
+            <i class="fas fa-calculator text-green-500 text-2xl mb-4"></i>
+            <h4 class="font-bold text-gray-900 mb-2">KPI va Oyliklar</h4>
+            <p class="text-gray-600 text-sm">Oy oxirida mentorlarning natijalarini tahlil qilish va oyliklarni hisoblash.</p>
+          </div>
+          
+          <div class="p-6 hover:bg-gray-50 transition">
+            <i class="fas fa-trophy text-yellow-500 text-2xl mb-4"></i>
+            <h4 class="font-bold text-gray-900 mb-2">Musobaqalar</h4>
+            <p class="text-gray-600 text-sm">Har oy guruhlar o'rtasida bellashuv va musobaqalar tashkil qilish.</p>
+          </div>
+          
+          <div class="p-6 hover:bg-gray-50 transition">
+            <i class="fas fa-calendar-star text-red-500 text-2xl mb-4"></i>
+            <h4 class="font-bold text-gray-900 mb-2">Katta Tadbirlar</h4>
+            <p class="text-gray-600 text-sm">3 oyda bir bo'ladigan tadbirlarning saviyasi va natijaviyligini ta'minlash.</p>
+          </div>
+          
+          <div class="p-6 hover:bg-gray-50 transition">
+            <i class="fas fa-user-plus text-indigo-500 text-2xl mb-4"></i>
+            <h4 class="font-bold text-gray-900 mb-2">HR va Tarbiya</h4>
+            <p class="text-gray-600 text-sm">Yangi mentorlarni topish, ularni tarbiyalash va ishga tayyorlash tizimi.</p>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+    
+    <!-- 3. KPI va Moliyaviy Tizim & Kutilayotgan Natija -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      
+      <!-- KPI Tizimi -->
+      <section class="bg-gradient-to-br from-slate-800 to-slate-900 text-white rounded-2xl p-8 shadow-lg relative overflow-hidden">
+        <div class="absolute top-0 right-0 -mt-4 -mr-4 w-24 h-24 bg-white opacity-10 rounded-full blur-xl"></div>
+        
+        <h2 class="text-xl font-bold mb-6 flex items-center">
+          <i class="fas fa-chart-line mr-3 text-yellow-400"></i> KPI Tizimi va Resurslar
+        </h2>
+        
+        <div class="bg-white/10 rounded-xl p-6 backdrop-blur-sm border border-white/10 mb-6">
+          <p class="text-gray-300 text-sm uppercase tracking-wider mb-2">Har bir guruh uchun bonus</p>
+          <div class="text-4xl font-bold text-white mb-1">200,000 so'm</div>
+          <p class="text-sm text-green-300">Har bir faol guruh uchun qo'shimcha</p>
+        </div>
+        
+        <div class="bg-red-500/20 rounded-xl p-4 border border-red-500/30 flex items-start gap-3">
+          <i class="fas fa-exclamation-circle text-red-400 mt-1"></i>
+          <div>
+            <h4 class="font-bold text-red-200 text-sm">Muhim Shart!</h4>
+            <p class="text-xs text-gray-300 mt-1">Ushbu KPI bonusi guruhdagi o'quvchilar soni <span class="font-bold text-white">8 nafardan kam bo'lsa</span> to'lanmaydi.</p>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Kutilayotgan Natija -->
+      <section class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+        <h2 class="text-xl font-bold text-gray-800 mb-6 flex items-center">
+          <i class="fas fa-bullseye mr-3 text-green-600"></i> Kutilayotgan Natijalar
+        </h2>
+        
+        <ul class="space-y-4">
+          <li class="flex items-start">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-green-100 flex items-center justify-center text-green-600 mr-3 mt-1">
+              <i class="fas fa-check"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-gray-800">Mas'uliyatning Oshishi</h4>
+              <p class="text-sm text-gray-500">Har bir guruhda ustozlar nazorati kuchayadi va mas'uliyat ortadi.</p>
+            </div>
+          </li>
+          <li class="flex items-start">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-green-100 flex items-center justify-center text-green-600 mr-3 mt-1">
+              <i class="fas fa-code"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-gray-800">Faol Musobaqalar</h4>
+              <p class="text-sm text-gray-500">Har oy Xakaton va musobaqalarda muntazam ishtirok ta'minlanadi.</p>
+            </div>
+          </li>
+          <li class="flex items-start">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-green-100 flex items-center justify-center text-green-600 mr-3 mt-1">
+              <i class="fas fa-smile"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-gray-800">Yuqori NPS</h4>
+              <p class="text-sm text-gray-500">O'quvchilar qoniqish darajasi (NPS) 95% dan oshishi kutilmoqda.</p>
+            </div>
+          </li>
+          <li class="flex items-start">
+            <div class="flex-shrink-0 w-8 h-8 rounded-full bg-green-100 flex items-center justify-center text-green-600 mr-3 mt-1">
+              <i class="fas fa-user-graduate"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-gray-800">Kadrlar Zaxirasi</h4>
+              <p class="text-sm text-gray-500">Yangi mentor topishdagi muammolar tizimli hal qilinadi.</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </div>
+    
+  </main>
+  
+  <footer class="text-center p-6 text-gray-400 text-sm mt-8">
+    &copy; 2026 O'quv Markazi Rivojlanish Bo'limi
+  </footer>
+  
+</body>
+</html>
